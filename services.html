@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Services page of Your Website" />
+  <title>Your Website — Services</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; }
+    header, footer { background:rgb(117, 196, 220); color:#fff; padding: 16px; }
+    nav ul { display:flex; gap:16px; list-style:none; padding:0; margin:8px 0 0; }
+    nav a { color:#fff; text-decoration:none; }
+    nav a[aria-current="page"] { text-decoration: underline; font-weight: 700; }
+    main { padding: 24px; }
+    .grid { display:grid; gap:16px; background-color: rgb(156, 159, 132); grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card { border:1px solid #eee; border-radius:8px; padding:16px; background:#fff; }
+    .card a { display:inline-block; margin-top:8px; }
+    h3 { color: rgb(132, 152, 159);text-align:center }
+    h2  { color: rgb(132, 152, 159);text-align:center }
+    .inquire-btn {background-color: hsl(0, 73%, 47%);color: white;padding: 12px 25px;border: none;border-radius: 8px;cursor: pointer;font-size: 16px;}
+    .inquire-btn:hover {background-color: #ec4040;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PrimeGrain</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" aria-current="page">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <header>
+      <h2>Our Services</h2>
+      <p>We are committed to providing complete rice solutions that ensure quality, convenience, and customer satisfaction..</p>
+    </header>
+
+    <section aria-label="Service list" class="grid">
+      <article class="card">
+        <h3>Service A:Rice Distribution</h3>
+        <p>We supply different varieties of rice such as jasmine, long grain,short grain,medium grain and local rice. Each product is carefully handled to maintain its quality.</p>
+        <a href="contact.html" class="inquire-btn">Inquire →</a>
+      </article>
+      <article class="card">
+        <h3>Service B:Bulk & Retail Orders</h3>
+        <p>We offer competitive pricing for bulk orders and flexible retail options to meet the needs of various customers.</p>
+        <a href="contact.html" class ="inquire-btn">Inquire →</a>
+      </article>
+      <article class="card">
+        <h3>Service C:Door-to-Door Delivery</h3>
+        <p>We provide convenient door-to-door delivery services for our customers, ensuring that fresh rice reaches them in a timely manner.</p>
+        <a href="contact.html" class="inquire-btn">Inquire →</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> PrimeGrain. All rights reserved.</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
